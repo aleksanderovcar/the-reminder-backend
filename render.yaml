@@ -8,7 +8,3 @@ services:
     envVars:
       - key: REMINDER_SECRET_KEY
         generateValue: true
-    disk:
-      name: reminder-data
-      mountPath: /data
-      sizeGB: 1
